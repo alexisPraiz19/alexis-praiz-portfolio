@@ -1,0 +1,15 @@
+@import "font.css";
+@import "normalize.css";
+@import "global.css";
+@import "variables.css";
+@import "reusable.css";
+@import "animation.css";
+@import "stars.css";
+
+@import "../app/menu.css";
+@import "../app/sidebar.css";
+@import "../app/projects.css";
+@import "../app/about.css";
+@import "../app/tech.css";
+@import "../app/curriculum.css";
+@import "../app/contact.css";

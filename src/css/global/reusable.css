@@ -1,0 +1,49 @@
+#app{
+    .r-flex{
+        display: flex;
+        align-items: center;
+    }
+
+    .r-height_section{ 
+        min-height: 100vh;
+        align-content: center;
+    }
+
+    .r-padding_section{ padding-inline: 5% }
+
+    .r-button{
+        background-color: transparent;
+        border: none;
+        cursor: pointer;
+    }
+
+    .r-title-style{
+        font-family: "Rajdhani Bold";
+        text-shadow: var(--text-shadow);
+        text-transform: uppercase;
+        letter-spacing: 3px;
+    }
+
+    .r-section_title{
+        justify-content: space-between;
+        gap: 20px;
+        width: 100%;
+        margin-bottom: 40px;
+
+        .r-section_title__line{ flex: 1; height: 2px }
+
+        .line_left{ background: linear-gradient(to right, transparent, var(--green-200)) }
+        .line_right{ background: linear-gradient(to left, transparent, var(--green-200)) }
+
+        .title{
+            font-size: 1.8rem;
+            font-family: "Audiowide" !important;
+        }
+    }
+
+    .animation-fadeIn_section{
+        opacity: 0;
+        animation: fadeIn-section .2s ease forwards;
+        animation-play-state: paused;
+    }
+}

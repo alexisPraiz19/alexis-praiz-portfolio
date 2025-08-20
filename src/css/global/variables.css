@@ -1,0 +1,15 @@
+:root{
+    --green-100: #66D19E; /* Ideal para botones, sombras o elementos activos. */
+    --green-200: #00B36B; /* Un verde brillante y profesional (primario). */
+    --green-300: #014D40; /* Transmite estabilidad y profundidad. */
+    --green-400: #F0FFF8; /* Suave y agradable a la vista para mantener claridad. */
+    --green-500: #A0AEC0; /* Texto secundario. Complementa el verde sin robar protagonismo. */
+
+    --green-600: #1DB954; /* Verde primario (branding, botones principales). */
+    --green-700: #0F2D23; /* Verde profundo (fondos oscuros, navbar, footer). */
+    --green-800: #A3FFD6; /* Verde menta (hover, detalles sutiles). */
+    --green-900: #F6FFF9; /* Crema claro (fondo general o alternativo). */
+    --green-1000: #2E2E2E; /* Gris carbón (texto, íconos). */
+
+    --text-shadow: 0 0 20px var(--green-100);
+}

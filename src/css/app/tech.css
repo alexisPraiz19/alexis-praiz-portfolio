@@ -1,0 +1,131 @@
+.tech{
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(to top, transparent, rgba(15, 45, 35, 1) 123%);
+
+    .tech-content{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+
+        .tech-content_article{
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px -1px var(--green-200);
+
+            &:first-child{
+                transform: scale(0);
+                animation: fadeIn-skills .3s ease forwards;
+                animation-play-state: paused;
+            }
+
+            .article-title{
+                gap: 5px;
+                margin-bottom: 10px;
+                font-size: 1.32rem;
+
+                span{ font-size: .8rem }
+            }
+
+            .article-list{ list-style: none }
+
+            &:first-child .article-list{
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(30%, 1fr));
+                gap: 15px;
+                justify-items: center;
+
+                .article-list_item{
+                    flex-direction: column;
+                    width: 100px;
+                    padding: 10px;
+                    border-radius: 6px;
+                    cursor: pointer;
+                    transition: scale .2s ease;
+
+                    &:hover{ 
+                        scale: 1.05;
+                        box-shadow: 0 0 3px -1px var(--green-200);
+                    }
+
+                    img{
+                        width: 70px; height: auto;
+                        margin-bottom: 10px;
+                        padding: 14px;
+                        border-radius: 6px;
+                        object-fit: contain;
+                        aspect-ratio: 1/1;
+                        pointer-events: none;
+                    }
+
+                    span{
+                        font-size: .8rem;
+                        letter-spacing: 1px;
+                        text-align: center;
+                        pointer-events: none;
+                    }
+                }
+
+                .active{ 
+                    transform: scale(1.05);
+                    box-shadow: 0 0 5px -1px var(--green-200);
+                }
+            }
+
+            &:last-child .article-list{
+                display: flex;
+                flex-direction: column;
+                justify-content: space-around;
+                height: 90%;
+                font-family: "Audiowide";
+                font-size: .92rem;
+
+                .article-list_item{
+                    gap: 10px;
+                    text-transform: capitalize;
+                    
+                    .check-circle{
+                        position: relative;
+                        display: inline-block;
+                        width: 20px; height: 20px;
+                        border: 1px solid var(--green-800);
+                        border-radius: 50%;
+                        background-color: rgba(22, 101, 52, .4);
+
+                        &::before{
+                            content: "✓";
+                            position: absolute;
+                            top: 50%; left: 50%;
+                            font-size: .8rem;
+                            transform: translate(-50%, -50%);
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (width <= 800px){ .tech .tech-content .tech-content_article .article-title span{ font-size: .7rem } }
+
+@media (width <= 620px){
+    .tech{
+        .tech-content{
+            grid-template-columns: 1fr;
+            margin-block: 50px;
+            padding-inline: 0 !important;
+
+            .tech-content_article{
+                &:first-child .article-title{ display: none }
+                &:last-child{ height: 300px }
+
+                .article-title{ 
+                    text-align: center;
+                    justify-content: center;
+                }
+            }
+        }
+    }
+}
+
+@media (width <= 500px){ .tech{ padding: 40px } }

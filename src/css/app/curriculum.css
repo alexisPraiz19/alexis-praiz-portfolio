@@ -1,0 +1,40 @@
+.curriculum{
+    .curriculum-content{
+        flex-direction: column;
+        gap: 20px;
+        width: 90%;
+        max-width: 620px;
+        margin-inline: auto;
+
+        .curriculum-content_link{
+            position: relative;
+            padding: 8px 12px;
+            font-size: .9rem;
+            align-self: end;
+            color: currentColor;
+            box-shadow: 0 0 5px -1px var(--green-200);
+            border-radius: 5px;
+            text-decoration: none;
+            overflow: hidden;
+            
+            &::after{
+                content: "";
+                position: absolute;
+                top: 0; left: 100%;
+                width: 100%; height: 100%;
+                background-color: rgba(26, 255, 0, 0.075);
+                transition: left .2s ease;
+            }
+
+            &:hover{
+                box-shadow: 0 0 10px -1px var(--green-200);
+                &::after{ left: 0 }
+            }
+        }
+
+        .curriculum-content_pdf{
+            width: 100%; height: 600px;
+            filter: brightness(.9);
+        }
+    }
+}

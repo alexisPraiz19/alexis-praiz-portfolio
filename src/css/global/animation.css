@@ -1,0 +1,48 @@
+/*@keyframes auto-rotate {
+    from{ transform: perspective(1000px) rotateX(-16deg) rotateY(0deg) }
+    to{ transform: perspective(1000px) rotateX(-16deg) rotateY(360deg) }
+}*/
+
+@keyframes tags_carousel {
+    from{ transform: translateX(0); }
+    to{ transform: translateX(-100%); }
+}
+
+@keyframes move_about_image {
+    from{ opacity: 0 }
+    to{ 
+        opacity: 1;
+        transform: translateX(-60px); 
+    }
+}
+
+@keyframes fadeIn-skills { to{ transform: scale(1) } }
+
+@keyframes fadeIn-section {
+    from{ opacity: 0 }
+    to{ opacity: 1 }
+}
+
+@keyframes copied_text {
+    from{ opacity: 0 }
+    to{ opacity: 1 }
+}
+
+@keyframes project_card {
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes infinite_scrollX {
+    from{ transform: translateX(0) }
+    to{ transform: translateX(calc(-50% - 5.1px)); }
+}
+
+@media (width <= 500px){
+    @keyframes auto-rotate {
+        from{ transform: perspective(1000px) rotateX(0deg) rotateY(0deg) }
+        to{ transform: perspective(1000px) rotateX(0deg) rotateY(360deg) }
+    }
+}
